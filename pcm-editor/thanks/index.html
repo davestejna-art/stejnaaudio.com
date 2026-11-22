@@ -1,0 +1,154 @@
+<!doctype html>
+<!-- DRAFT (2026-11-22, editor e418), branch pcm-editor-page. NOT PUBLISHED; pushing to main publishes it, which is Dave's yes.
+     The THANK-YOU page: the licence download. Paddle checkout's successUrl points here. Fill every ⟦…⟧, remove
+     "noindex" and the draft notice before publishing.
+     HOW IT GETS THE PURCHASE: Paddle adds nothing to the success URL (Nexus_8x_PCM_Editor/licence_issuer/DOCS_READ.md 4),
+     so the BUY page's Paddle.js eventCallback, on `checkout.completed`, stores
+         sessionStorage["stejna-pcm-purchase"] = JSON.stringify({transaction_id: data.transaction_id, email: data.customer.email})
+     before Paddle redirects here. Nothing personal goes in a URL. If it is missing (another tab, a later visit), the
+     buyer types the transaction id and email from the receipt.
+     THE ISSUER (licence_issuer/worker.js) checks everything with Paddle itself; this page trusts nothing it sends.
+     ⚠ NOT YET RUN IN A BROWSER against a running issuer: there is no issuer URL until his Cloudflare account. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Thank You · Stejna PCM Editor</title>
+<meta name="description" content="Download your Stejna PCM Editor licence.">
+<link rel="canonical" href="https://stejnaaudio.com/pcm-editor/thanks/">
+<meta name="theme-color" content="#141518">
+<link rel="icon" href="/img/emblem.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<style>
+  .licence-form label { display: block; margin: 18px 0 6px; color: var(--ink); font-weight: 700; }
+  .licence-form .hint { margin: 4px 0 0; color: var(--dim); font-size: 15px; }
+  .licence-form input {
+    width: 100%; max-width: 460px; padding: 10px 12px; border-radius: 6px; font: inherit;
+    background: var(--glass); color: var(--core); border: 1px solid var(--pill-rim);
+  }
+  .licence-form input:focus { outline: 2px solid var(--cyan); outline-offset: 1px; }
+  .licence-form button {
+    margin-top: 22px; padding: 10px 22px; border-radius: 6px; font: inherit; font-weight: 700; cursor: pointer;
+    color: var(--ink); background: linear-gradient(var(--face-top), var(--face-bot)); border: 1px solid var(--bezel-top);
+  }
+  .licence-form button:disabled { opacity: .5; cursor: default; }
+  #said { min-height: 1.6em; margin-top: 18px; }
+  #said.error { color: #F5A623; }
+  #got[hidden], #receipt-fields[hidden] { display: none; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="masthead" href="/" aria-label="Stejna Audio home"><img src="/img/emblem.svg" alt="" width="38" height="38"><span><span class="top">STEJNA</span><span class="sub">AUDIO</span></span></a>
+    <nav aria-label="Site">
+      <ul>
+        <li><a href="/">Stejna Mix</a></li>
+        <li><a href="/pocket-mix/">Pocket Mix</a></li>
+        <li><a href="/pcm-editor/">PCM Editor</a></li>
+        <li><a href="/support/">Support</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <div class="prose">
+  <p class="summary"><strong>Draft.</strong> This page is not published yet.</p>
+  <p class="kicker">Stejna PCM Editor</p>
+  <h1>Thank you</h1>
+  <p>Your licence is a small file in your name. Type the name the editor should show, then download it.</p>
+
+  <form class="licence-form" id="form" novalidate>
+    <label for="name">Name on the licence</label>
+    <input id="name" name="name" autocomplete="name" maxlength="100" required>
+    <p class="hint">Shown in the editor's About box. Your email is never shown.</p>
+
+    <div id="receipt-fields" hidden>
+      <label for="txn">Transaction ID</label>
+      <input id="txn" name="txn" autocomplete="off" spellcheck="false" placeholder="txn_…">
+      <p class="hint">On your receipt from Paddle. ⟦check where the receipt shows it⟧</p>
+      <label for="email">Email you paid with</label>
+      <input id="email" name="email" type="email" autocomplete="email">
+    </div>
+
+    <button type="submit" id="go">Download my licence</button>
+    <p id="said" role="status" aria-live="polite"></p>
+  </form>
+
+  <div id="got" hidden>
+    <h2>Installing it</h2>
+    <ol>
+      <li>Open Stejna PCM Editor.</li>
+      <li>Choose <strong>Help ▸ Register…</strong> and pick the file you just downloaded, <strong>Stejna PCM Editor Licence.stejnalicence</strong>.</li>
+      <li>The editor says who it's registered to, and the demo pauses stop.</li>
+    </ol>
+    <p>Keep the file somewhere safe. If you lose it, come back to this page with your receipt and download it again: it's the same licence.</p>
+  </div>
+
+  <h2>Need help?</h2>
+  <p>Write to <a href="mailto:support@stejnaaudio.com">support@stejnaaudio.com</a> with your receipt and we'll send your licence.</p>
+  <p><a href="/pcm-editor/">Stejna PCM Editor</a> · <a href="/pcm-editor/terms/">Terms of sale</a> · <a href="/pcm-editor/refunds/">Refund policy</a> · <a href="/pcm-editor/privacy/">Privacy</a></p>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <ul>
+      <li><a href="/">Stejna Mix</a></li>
+      <li><a href="/pocket-mix/">Pocket Mix</a></li>
+      <li><a href="/pcm-editor/">PCM Editor</a></li>
+      <li><a href="/support/">Support</a></li>
+      <li><a href="/privacy/">Privacy</a></li>
+      <li><a href="mailto:support@stejnaaudio.com">support@stejnaaudio.com</a></li>
+    </ul>
+    <p>Stejna PCM Editor is made by Stejna Audio. It is not affiliated with, endorsed by or sponsored by Lexicon or Harman. Lexicon, PCM 80 and PCM 90 are trademarks of their owners, used here only to say which units it works with.</p>
+    <p>© 2026 Stejna Audio</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var ISSUER = "⟦issuer URL, e.g. https://stejna-licence-issuer.<account>.workers.dev⟧/licence";
+  var FILE = "Stejna PCM Editor Licence.stejnalicence";
+  var form = document.getElementById("form"), said = document.getElementById("said"), go = document.getElementById("go");
+  var purchase = null;
+  try { purchase = JSON.parse(sessionStorage.getItem("stejna-pcm-purchase") || "null"); } catch (e) { purchase = null; }
+  if (!purchase || !/^txn_[a-z0-9]{26}$/.test(purchase.transaction_id || "") || !purchase.email) {
+    purchase = null;
+    document.getElementById("receipt-fields").hidden = false;
+  }
+  function say(text, isError) { said.textContent = text; said.className = isError ? "error" : ""; }
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var name = document.getElementById("name").value.trim();
+    var txn = purchase ? purchase.transaction_id : document.getElementById("txn").value.trim().toLowerCase();
+    var email = purchase ? purchase.email : document.getElementById("email").value.trim();
+    if (!name) return say("Please type the name the editor should show.", true);
+    if (!/^txn_[a-z0-9]{26}$/.test(txn)) return say("Please type the transaction ID from your receipt. It starts with txn_.", true);
+    if (!email) return say("Please type the email you paid with.", true);
+    go.disabled = true;
+    say("Making your licence…", false);
+    fetch(ISSUER, { method: "POST", headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ transaction_id: txn, email: email, name: name }) })
+      .then(function (res) {
+        if (res.ok) return res.blob().then(function (blob) {
+          var a = document.createElement("a");
+          a.href = URL.createObjectURL(blob); a.download = FILE;
+          document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(function () { URL.revokeObjectURL(a.href); }, 60000);
+          say("Your licence is downloading.", false);
+          document.getElementById("got").hidden = false;
+        });
+        return res.json().then(function (j) { say(j.error || "Something went wrong. Please contact support.", true); },
+                               function () { say("Something went wrong. Please contact support.", true); });
+      }, function () { say("We couldn't reach the licence service. Please try again in a minute, or contact support.", true); })
+      .then(function () { go.disabled = false; });
+  });
+})();
+</script>
+</body>
+</html>
