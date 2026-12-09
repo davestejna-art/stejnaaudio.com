@@ -7,12 +7,13 @@ no analytics, nothing loaded from other sites.
 |---|---|
 | `index.html` | home: Stejna Mix (hero, the App Preview video, Pocket Mix, StompTap, screenshots, features) |
 | `pocket-mix/index.html` | /pocket-mix: Stejna Mix on iPhone |
+| `test-tones/index.html` | /test-tones: the album Test Tones for Live Sound (Stejna Audio Test Bench) on Spotify and Apple Music: what's on it, and the settings to turn off before measuring |
 | `support/index.html` | /support: contact, compatibility, FAQ |
 | `privacy/index.html` | /privacy: the Stejna Mix privacy policy (App Store Connect links here) |
 | `404.html` | not found |
 | `viewer.js` | the screenshot viewer: a screenshot opens big, to page through with the arrows, a swipe or the arrow keys; the X, Escape, a tap beside it or Back closes it. Pages with a `.shots` list load it; without JavaScript the link opens the picture by itself |
 | `style.css` | the one stylesheet |
-| `img/` | emblem and title SVGs, icons, link-preview image, iPad screenshots (`shots/NN_name-800.webp` and `-1600.webp`), iPhone screenshots (`phone/NN_name-900.webp` and `-1800.webp`) |
+| `img/` | emblem and title SVGs (`vfd-test-tones.svg` too), icons, link-preview image, the album cover (`test-tones/cover-600.webp`, `-1200.webp`, `-1200.jpg` for link previews, from the release's `Cover_A_display.png`), iPad screenshots (`shots/NN_name-800.webp` and `-1600.webp`), iPhone screenshots (`phone/NN_name-900.webp` and `-1800.webp`) |
 | `video/` | the App Previews for the web, each silent with a poster: iPad (`stejna-mix-ipad.mp4`, 1280 x 960) and Pocket Mix (`pocket-mix-iphone.mp4`, 1280 x 590) |
 
 The header and footer are repeated in each page; change all of them together.
