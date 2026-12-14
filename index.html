@@ -16,11 +16,14 @@
 <meta property="og:url" content="https://stejnaaudio.com/">
 <meta property="og:image" content="https://stejnaaudio.com/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<script>/* the X32 launch price: shown until the price returns on Fri Dec 18 (Eastern), so the page can never show a stale price */
+if (Date.now() < Date.parse('2026-12-18T00:00:00-05:00')) document.documentElement.classList.add('sale');</script>
 <link rel="stylesheet" href="/style.css">
 <script src="/viewer.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<a class="sale-strip" data-sale href="https://apps.apple.com/app/id6821115687"><span class="sale-tag">X32 launch week</span> The full mixer is $9.99 through Thursday, Dec 17 <span class="was">(usually $14.99)</span></a>
 <header class="site-head">
   <div class="wrap">
     <a class="masthead" href="/" aria-label="Stejna Audio home"><img src="/img/emblem.svg" alt="" width="38" height="38"><span><span class="top">STEJNA</span><span class="sub">AUDIO</span></span></a>
@@ -40,27 +43,43 @@
   <section class="hero wrap">
     <p class="kicker">For iPad and iPhone</p>
     <h1 class="vfd-well"><img src="/img/vfd-title.svg" alt="Stejna Mix" width="610" height="90"></h1>
+    <p class="news">Now for the Behringer X32</p>
     <p class="lede">The mixer app built for playing live: just the faders you need tonight, a dedicated meter bridge, global tap tempo and all 61 X Air effects redesigned. And on iPhone, <a href="/pocket-mix/">Pocket Mix</a> puts your whole gig in your pocket.</p>
     <p class="compat">Works with the Behringer X32, Midas MR18 and MR12, and Behringer XR18, XR16, XR12 and X18. Requires iPadOS or iOS&nbsp;16 or later.</p>
     <p class="get"><a class="key" href="https://apps.apple.com/app/id6821115687">Download on the App Store</a></p>
-    <p class="price">Free to download, with the demo mixer and My Mix, your own monitor mix. One $14.99 purchase unlocks the full mixer on your iPad and iPhone. No subscription.</p>
+    <p class="price">Free to download, with the demo mixer and My Mix, your own monitor mix. One <span data-after-sale>$14.99 purchase</span><span data-sale>$9.99 purchase (the launch price through Thursday, Dec 17; usually $14.99)</span> unlocks the full mixer on your iPad and iPhone. No subscription.</p>
     <figure>
       <div class="device">
-        <img src="/img/shots/01_mixer-1600.webp" srcset="/img/shots/01_mixer-800.webp 800w, /img/shots/01_mixer-1600.webp 1600w" sizes="(min-width: 1104px) 1040px, 94vw" width="1600" height="1200" alt="The Mixer tab on iPad: sixteen channel strips with faders, sends and meters, and snapshot and tap-tempo controls at the right." fetchpriority="high">
+        <img src="/img/shots/01_x32_mixer-1600.webp" srcset="/img/shots/01_x32_mixer-800.webp 800w, /img/shots/01_x32_mixer-1600.webp 1600w" sizes="(min-width: 1104px) 1040px, 94vw" width="1600" height="1200" alt="The Mixer page on iPad, on a Behringer X32: sixteen channel strips with sends, EQ and dynamics curves, faders and meters, the Aux, FX returns and Main LR, and the scene, DCA, bus and effect controls at the right." fetchpriority="high">
       </div>
-      <figcaption>The Mixer page. The tap tempo and the four effects stay on screen on every page.</figcaption>
+      <figcaption>The Mixer page on an X32, in Night: channels 1-16, with 17-32 one tap away. The tap tempo, scenes and effects stay on screen on every page.</figcaption>
     </figure>
+  </section>
+
+  <section class="section wrap" aria-labelledby="new">
+    <div class="spotlight">
+      <p class="kicker">New in 1.1.2</p>
+      <h2 id="new">Every channel and bus on the X32.</h2>
+      <ul class="new-list">
+        <li>All 32 channels and all 16 mix buses</li>
+        <li>The six matrices, with their sources</li>
+        <li>FX 1-8, with level meters on every effect</li>
+        <li>M/C, the USB stick player and all 100 scenes</li>
+        <li>Big view on iPad: a whole channel on one page</li>
+      </ul>
+      <p>The Midas MR12 and the Behringer XR12 and XR16 work now too. Already bought the full mixer? It covers every one, at no extra cost.</p>
+    </div>
   </section>
 
   <section class="section wrap video" aria-labelledby="watch">
     <div class="section-head">
       <h2 id="watch">See it in action</h2>
-      <p>Thirty seconds on a Midas MR18 with a band playing. The video has no sound.</p>
+      <p>Thirty seconds on the X32: Big view, the matrices, delays in note values, snapshots with GO and the themes. The video has no sound.</p>
     </div>
     <figure>
       <div class="device">
-        <video controls muted playsinline preload="none" poster="/video/stejna-mix-ipad-poster.webp" width="1280" height="960" aria-label="Stejna Mix on iPad: the house PIN, the mixer, a channel's detail panel, the effects, building a Perform group with big faders and a meter bridge, and My Mix, a player's own monitor mix.">
-          <source src="/video/stejna-mix-ipad.mp4" type="video/mp4">
+        <video controls muted playsinline preload="none" poster="/video/stejna-mix-x32-ipad-poster.webp" width="1280" height="960" aria-label="Stejna Mix on iPad with a Behringer X32: all 32 channels, Big view, the matrices, a delay following TAP in note values, snapshots with GO, and the themes.">
+          <source src="/video/stejna-mix-x32-ipad.mp4" type="video/mp4">
         </video>
       </div>
     </figure>
@@ -88,27 +107,27 @@
   <section class="section wrap" aria-labelledby="look">
     <div class="section-head">
       <h2 id="look">A look inside</h2>
-      <p>Tap a picture to see it full size.</p>
+      <p>Shown in eight of the 22 themes. Tap a picture to see it full size.</p>
     </div>
     <ul class="shots">
-      <li><figure><a href="/img/shots/02_perform-1600.webp"><img src="/img/shots/02_perform-800.webp" width="800" height="600" loading="lazy" alt="Perform mode: six big faders for a trio, with large Mute and Solo keys."></a>
-        <figcaption><strong>Perform mode.</strong> Just the faders you need tonight, with big Mute and Solo keys.</figcaption></figure></li>
-      <li><figure><a href="/img/shots/03_perform_meters-1600.webp"><img src="/img/shots/03_perform_meters-800.webp" width="800" height="600" loading="lazy" alt="The meter bridge full screen: every input, effect, bus and main level."></a>
-        <figcaption><strong>Meter bridge.</strong> Every level, full screen, one tap away.</figcaption></figure></li>
-      <li><figure><a href="/img/shots/08_channel-1600.webp"><img src="/img/shots/08_channel-800.webp" width="800" height="600" loading="lazy" alt="The Channel tab: input, gate, EQ, compressor and sends for one channel."></a>
-        <figcaption><strong>Channel tab, redesigned.</strong> Gate, EQ, compressor and sends side by side.</figcaption></figure></li>
-      <li><figure><a href="/img/shots/09_eq-1600.webp"><img src="/img/shots/09_eq-800.webp" width="800" height="600" loading="lazy" alt="The EQ tab: a four-band EQ curve with a low cut, and the selected-strip summary display."></a>
-        <figcaption><strong>EQ, redesigned.</strong> A large, clear curve, with the selected-strip summary beside it. Tap a line of the summary to jump to its tab.</figcaption></figure></li>
-      <li><figure><a href="/img/shots/10_meters-1600.webp"><img src="/img/shots/10_meters-800.webp" width="800" height="600" loading="lazy" alt="The Meter tab, with every level at once, and FX 1-4 named in clear displays at the right."></a>
-        <figcaption><strong>Meter tab.</strong> Every level at once, with FX 1-4 named at the right, as on every tab.</figcaption></figure></li>
-      <li><figure><a href="/img/shots/07_effect_browser-1600.webp"><img src="/img/shots/07_effect_browser-800.webp" width="800" height="600" loading="lazy" alt="The effect browser: folders for reverbs, delays, modulation, EQs, dynamics, enhancers, amps and pitch."></a>
-        <figcaption><strong>Effects in folders.</strong> All 61 X Air effects by category, A to Z, one tap per folder.</figcaption></figure></li>
-      <li><figure><a href="/img/shots/04_hall_reverb-1600.webp"><img src="/img/shots/04_hall_reverb-800.webp" width="800" height="600" loading="lazy" alt="The Hall Reverb effect face, with a display drawing the reverb's decay."></a>
-        <figcaption><strong>Every effect redesigned.</strong> A hardware-style face with more parameters to edit. The hall reverb's display shows its decay.</figcaption></figure></li>
-      <li><figure><a href="/img/shots/05_delay-1600.webp"><img src="/img/shots/05_delay-800.webp" width="800" height="600" loading="lazy" alt="The Stereo Delay effect face, with a display showing the delay's routing."></a>
-        <figcaption><strong>Global tap tempo.</strong> Your delays follow the TAP key on every tab, or a footswitch with StompTap. The stereo delay's display shows its routing.</figcaption></figure></li>
-      <li><figure><a href="/img/shots/06_combinator-1600.webp"><img src="/img/shots/06_combinator-800.webp" width="800" height="600" loading="lazy" alt="The Stereo Combinator effect face, with five bands and gain-reduction meters."></a>
-        <figcaption><strong>Combinator.</strong> Live gain reduction on every band.</figcaption></figure></li>
+      <li><figure><a href="/img/shots/02_x32_big_view-1600.webp"><img src="/img/shots/02_x32_big_view-800.webp" width="800" height="600" loading="lazy" alt="Big view on iPad: the Kick channel's input, EQ, gate, compressor, sends, fader, DCAs and mute groups on one page, in the Control Room theme."></a>
+        <figcaption><strong>Big view.</strong> A whole channel on one page: input, EQ, gate, compressor, sends and fader. In Control Room.</figcaption></figure></li>
+      <li><figure><a href="/img/shots/03_x32_perform-1600.webp"><img src="/img/shots/03_x32_perform-800.webp" width="800" height="600" loading="lazy" alt="Perform mode: six big faders for a trio, with large Mute and Solo keys and a meter bridge above, in the Night theme."></a>
+        <figcaption><strong>Perform mode.</strong> Just the faders you need tonight, with big Mute and Solo keys and a meter bridge. In Night.</figcaption></figure></li>
+      <li><figure><a href="/img/shots/04_x32_player-1600.webp"><img src="/img/shots/04_x32_player-800.webp" width="800" height="600" loading="lazy" alt="The X32's USB stick player on the Perform page: track number, time and big transport keys above the faders, in the Teakwood theme."></a>
+        <figcaption><strong>The USB stick player.</strong> Break music from the X32's stick, with big transport keys, on the Perform page. In Teakwood.</figcaption></figure></li>
+      <li><figure><a href="/img/shots/05_x32_hall_reverb-1600.webp"><img src="/img/shots/05_x32_hall_reverb-800.webp" width="800" height="600" loading="lazy" alt="The Hall Reverb effect face, with every parameter on a knob and a display, and the send and return at the bottom, in the Night theme."></a>
+        <figcaption><strong>Every effect redesigned.</strong> A hardware-style face, every parameter labeled with its unit. In Night.</figcaption></figure></li>
+      <li><figure><a href="/img/shots/06_x32_delay-1600.webp"><img src="/img/shots/06_x32_delay-800.webp" width="800" height="600" loading="lazy" alt="The Stereo Delay effect face with its time set to a quarter note from TAP, in the Amber Glow theme."></a>
+        <figcaption><strong>Delays follow TAP.</strong> In note values, from the TAP key on every page or a footswitch with StompTap. In Amber Glow.</figcaption></figure></li>
+      <li><figure><a href="/img/shots/07_x32_fx5_8-1600.webp"><img src="/img/shots/07_x32_fx5_8-800.webp" width="800" height="600" loading="lazy" alt="FX 5-8 on the X32: four effect slots with their level meters, in the Battle Station theme."></a>
+        <figcaption><strong>FX 5-8.</strong> All eight X32 effects, with level meters on every one. In Battle Station.</figcaption></figure></li>
+      <li><figure><a href="/img/shots/08_x32_matrix-1600.webp"><img src="/img/shots/08_x32_matrix-800.webp" width="800" height="600" loading="lazy" alt="A matrix on the X32: its sources, sends, EQ, compressor and fader, in the Hard Bop theme."></a>
+        <figcaption><strong>The six matrices.</strong> Each with its sources, EQ, compressor and fader. In Hard Bop.</figcaption></figure></li>
+      <li><figure><a href="/img/shots/09_x32_rta-1600.webp"><img src="/img/shots/09_x32_rta-800.webp" width="800" height="600" loading="lazy" alt="The RTA on the X32's M/C bus, with the live spectrum over the faders, in the Synthwave theme."></a>
+        <figcaption><strong>RTA.</strong> The live spectrum of any source, here the M/C. In Synthwave.</figcaption></figure></li>
+      <li><figure><a href="/img/shots/10_x32_meters-1600.webp"><img src="/img/shots/10_x32_meters-800.webp" width="800" height="600" loading="lazy" alt="The Meter tab on the X32: all 32 channels, FX sends and returns, matrices and 16 buses at once, in the Cool Jazz theme."></a>
+        <figcaption><strong>Meter tab.</strong> All 32 channels, the effects, buses and matrices at once. In Cool Jazz.</figcaption></figure></li>
     </ul>
   </section>
 
@@ -224,7 +243,7 @@
 
   <section class="section wrap about" aria-labelledby="about">
     <h2 id="about">Stejna Audio</h2>
-    <p>Stejna Audio is a new company with long roots in music technology. Its founder spent many years with audio software and hardware companies, shaping features and taking professional recording software and audio gear through testing to release, and has played live even longer. Stejna Audio makes the tools a working musician needs on stage: fast, clear and dependable when the room is full. Stejna Mix is the first.</p>
+    <p>Stejna Audio has deep roots in music technology. Its founder spent many years with audio software and hardware companies, shaping features and taking professional recording software and audio gear through testing to release, and has played live even longer. Stejna Audio makes the tools a working musician needs on stage: fast, clear and dependable when the room is full.</p>
     <p>Questions or feedback? Write to <a href="mailto:support@stejnaaudio.com">support@stejnaaudio.com</a>.</p>
   </section>
 </main>
