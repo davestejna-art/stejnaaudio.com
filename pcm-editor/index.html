@@ -1,14 +1,8 @@
 <!doctype html>
-<!--
-  DRAFT (2026-11-18), branch pcm-editor-page. NOT PUBLISHED. Pushing to main publishes it (GitHub Pages): that
-  is Dave's yes, asked plainly. Before publishing: remove the "noindex" meta and the draft notice; fill every
-  ⟦…⟧; make every claim match what 1.0 ships (open list: Nexus_8x_PCM_Editor/handoffs/PCM_EDITOR_SITE_DRAFT.md).
--->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
 <title>Stejna PCM Editor for Mac · Stejna Audio</title>
 <meta name="description" content="Stejna PCM Editor: edit, store and back up your Lexicon PCM 80 and PCM 90 from your Mac. $49, with a free demo.">
 <link rel="canonical" href="https://stejnaaudio.com/pcm-editor/">
@@ -27,6 +21,7 @@
         <li><a href="/">Stejna Mix</a></li>
         <li><a href="/pocket-mix/">Pocket Mix</a></li>
         <li><a href="/pcm-editor/" aria-current="page">PCM Editor</a></li>
+        <li><a href="/test-tones/">Test Tones</a></li>
         <li><a href="/support/">Support</a></li>
         <li><a href="/privacy/">Privacy</a></li>
       </ul>
@@ -36,48 +31,49 @@
 
 <main id="main">
   <section class="hero wrap">
-    <p class="summary"><strong>Draft.</strong> This page is not published yet.</p>
     <p class="kicker">For Mac</p>
     <h1>Stejna PCM Editor</h1>
     <p class="lede">Edit, store and back up your PCM 80 and PCM 90, right from your Mac.</p>
     <p class="compat">Works with the Lexicon PCM 80 and PCM 90, including the PCM 80's Dual FX and Pitch FX cards. Requires macOS 13 or later, on Apple silicon or Intel.</p>
-    <p class="get"><a class="key" href="⟦Paddle checkout link⟧">Buy for $49</a> <a class="key" href="⟦download link: the notarized app⟧">Download the free demo</a></p>
-    <p class="price">Free to try: the download is the full editor, with a short pause every few minutes until you add your licence. One $49 purchase unlocks it for good. No subscription, no account, and no internet needed once it's installed.</p>
-    <!-- ⟦screenshot: waits for the new STEJNA PCM EDITOR masthead (his decision 8: shown as a picture first). The
-         panel renders today still carry the old masthead and must not be used.⟧ -->
+    <ul class="status"><li class="pill on">Coming soon</li></ul>
+    <p class="price">$49, one purchase. No subscription. The free demo is the full editor and never expires.</p>
+    <!-- SCREENSHOT -->
   </section>
 
   <div class="wrap prose">
     <h2>What it does</h2>
     <ul>
-      <li><strong>Every parameter, drawn as the algorithm it belongs to.</strong> Each algorithm's controls are laid out on screen as its own block diagram, and every readout shows what the unit holds, read from the unit itself.</li>
-      <li><strong>Edit live.</strong> Drag a value and the unit follows. The editor reads the unit back, so the screen shows what the unit holds. Changes made on the unit's own front panel appear when you re-read.</li>
-      <li><strong>Store, with a backup first.</strong> Before it stores to a register, the editor shows you what is there now and keeps a copy of it on your Mac. After writing, it reads the register back and checks every field.</li>
-      <li><strong>Back up the whole unit</strong> in one go, to a file on your Mac.</li>
-      <li><strong>Open, send and save <code>.syx</code> files.</strong> Look at a program offline, send it to the unit to hear it, then store it where you want it.</li>
-      <li><strong>Finds your unit for you.</strong> Pick your MIDI port and the editor asks the unit what it is, so it opens the right editor for a PCM 80 or a PCM 90.</li>
+      <li><strong>Each algorithm as its own block diagram.</strong> All 41 PCM 80 algorithms (10 in the unit, 25 on the Dual FX card, 6 on the Pitch FX card) and the PCM 90's five, with the values on the signal path they belong to.</li>
+      <li><strong>Edit live.</strong> Drag a value and the unit follows. On release, the editor reads the unit back, so the screen shows what the unit holds. Changes made on the unit's front panel appear when you choose Re-read from Unit.</li>
+      <li><strong>Every program in one list.</strong> The Banks page reads the program names from the unit, bank by bank. Select a program and load it.</li>
+      <li><strong>Store, with a backup first.</strong> Before it stores to a register that holds a program, the editor shows that program's name and saves a copy on your Mac. After storing, it reads the register back and checks every value.</li>
+      <li><strong>Back up the whole unit.</strong> All your own programs, one <code>.syx</code> file each, in a folder you choose.</li>
+      <li><strong>Open, send and save <code>.syx</code> files.</strong> View a program with no unit connected, send it to the edit buffer to hear it, then store it to the register you choose.</li>
+      <li><strong>Finds the right editor.</strong> Choose your MIDI port. The editor asks the unit what it is and opens as a PCM 80 or a PCM 90.</li>
     </ul>
 
     <h2>What you need</h2>
     <ul>
       <li>A Mac with macOS 13 or later, Apple silicon or Intel.</li>
-      <li>A MIDI interface, with both the unit's MIDI IN and MIDI OUT connected to it. Each unit needs its own MIDI port.</li>
-      <li>SysEx enabled on the unit.</li>
-      <li>Tested with PCM 80 firmware 1.10 and PCM 90 firmware 1.00. The PCM 90's Dual Reverb card is not supported.</li>
+      <li>A MIDI interface, with the unit's MIDI In and MIDI Out both connected. Each unit needs its own MIDI port.</li>
+      <li>SysEx turned on at the unit.</li>
+      <li>The PCM 90's Dual Reverb card is not supported.</li>
     </ul>
 
-    <h2>Buying it</h2>
-    <p>One $49 purchase, with no subscription. You get a licence file in your name. The editor checks it on your Mac, with no internet, no activation and no account, so it keeps working whatever happens to this website. ⟦Updates: free for all of version 1, his to confirm.⟧</p>
-    <p>Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders. Paddle provides all customer service inquiries and handles returns.</p>
+    <h2>Price and license</h2>
+    <p>$49, one purchase, with no subscription. You get a license file in your name, for every Mac you own. The editor checks the file on your Mac: no internet, no activation, no account. Updates are free for all of version 1.</p>
+    <p>Stejna PCM Editor is sold through Paddle.com, our authorized reseller and the Merchant of Record for every order. Paddle handles payment, sales tax and refunds.</p>
     <p><a href="/pcm-editor/terms/">Terms of sale</a> · <a href="/pcm-editor/refunds/">Refund policy</a> · <a href="/pcm-editor/privacy/">Privacy</a></p>
 
     <h2>Questions</h2>
     <h3>What does the free demo do?</h3>
-    <p>Everything the full editor does, including storing to the unit. Every few minutes, sending edits pauses for a short while with a reminder to buy. A pause never interrupts a store, a dump or a backup, and reading the unit and backing it up are never paused. The demo doesn't expire.</p>
-    <h3>I lost my licence file</h3>
-    <p>Write to <a href="mailto:support@stejnaaudio.com">support@stejnaaudio.com</a> with the email address you bought with, and we'll send it again.</p>
+    <p>Everything the full editor does, including storing to the unit. Every 5 minutes, sending edits and program files pauses for 20 seconds. A pause never interrupts a store or a backup, and reading the unit is never paused. The demo never expires.</p>
+    <h3>What if I lose my license file?</h3>
+    <p>Write to <a href="mailto:support@stejnaaudio.com">support@stejnaaudio.com</a> from the email address on your order, and we'll replace it.</p>
     <h3>Is Stejna PCM Editor made by Lexicon?</h3>
-    <p>No. Stejna PCM Editor is made by Stejna Audio. It is not affiliated with, endorsed by or sponsored by Lexicon or Harman. Lexicon, PCM 80 and PCM 90 are trademarks of their owners, used here only to say which units it works with.</p>
+    <p>No. Stejna PCM Editor is made by Stejna Audio. It is not affiliated with, endorsed by or sponsored by Lexicon or Harman.</p>
+    <h3>Questions before you buy?</h3>
+    <p>Write to <a href="mailto:support@stejnaaudio.com">support@stejnaaudio.com</a>.</p>
   </div>
 </main>
 
@@ -87,6 +83,7 @@
       <li><a href="/">Stejna Mix</a></li>
       <li><a href="/pocket-mix/">Pocket Mix</a></li>
       <li><a href="/pcm-editor/">PCM Editor</a></li>
+      <li><a href="/test-tones/">Test Tones</a></li>
       <li><a href="/support/">Support</a></li>
       <li><a href="/privacy/">Privacy</a></li>
       <li><a href="mailto:support@stejnaaudio.com">support@stejnaaudio.com</a></li>

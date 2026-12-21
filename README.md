@@ -8,6 +8,7 @@ no analytics, nothing loaded from other sites.
 | `index.html` | home: Stejna Mix (hero, the App Preview video, Pocket Mix, StompTap, screenshots, features) |
 | `pocket-mix/index.html` | /pocket-mix: Stejna Mix on iPhone |
 | `test-tones/index.html` | /test-tones: the album Test Tones for Live Sound (Stejna Audio Test Bench) on Spotify and Apple Music: what's on it, and the settings to turn off before measuring |
+| `pcm-editor/index.html` | /pcm-editor: Stejna PCM Editor for Mac, with its own `terms/`, `refunds/` and `privacy/` (Paddle's website review reads them) |
 | `support/index.html` | /support: contact, compatibility, FAQ |
 | `privacy/index.html` | /privacy: the Stejna Mix privacy policy (App Store Connect links here) |
 | `404.html` | not found |
